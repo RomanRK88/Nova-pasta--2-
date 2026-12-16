@@ -1,0 +1,11 @@
+<svg xmlns=http://www.w3.org/2000/svg viewBox="0 0 700 500" role="img" aria-label="White envelope">
+
+  <rect x="80" y="100" width="540" height="310" rx="34" fill="#ffffff" stroke="#050505" stroke-width="14"/>
+
+  <path d="M88 115 L266 290 Q350 372 434 290 L612 115" fill="#ffffff" stroke="#050505" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M88 398 L266 230" fill="none" stroke="#050505" stroke-width="14" stroke-linecap="round"/>
+
+  <path d="M612 398 L434 230" fill="none" stroke="#050505" stroke-width="14" stroke-linecap="round"/>
+
+</svg>
